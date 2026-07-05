@@ -1,0 +1,4 @@
+SYMBOL = None
+TIMEFRAME = None
+LIMIT = 100
+SMA_LENGTH = 9
